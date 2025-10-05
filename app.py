@@ -13,7 +13,7 @@ import os
 # 2. App Initialization and Configuration
 app = Flask(__name__)
 app.config['SECRET_KEY'] = 'a-secret-key-you-should-change'
-app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+mysqlconnector://root:Avengers/2005@localhost/food_recommender'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+mysqlconnector://suvan:suvank123@localhost/food_recommender'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 # 3. Extensions Initialization
