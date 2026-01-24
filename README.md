@@ -13,7 +13,7 @@ An intelligent food ordering and recommendation system built with Python, Flask,
 -   *Dynamic Frontend:* A clean, responsive, and animated user interface built with Bootstrap 5.
 
 
-# Screenshots
+# App
 
 *Login Page*
 <img width="2829" height="1440" alt="image" src="https://github.com/user-attachments/assets/211079b2-629e-4ed5-8f02-290bee042550" />
